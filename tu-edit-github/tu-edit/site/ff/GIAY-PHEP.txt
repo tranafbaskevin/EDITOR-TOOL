@@ -1,0 +1,2 @@
+Bo nen MOV trong thu muc nay la FFmpeg (GPL-2.0-or-later), ban @ffmpeg/core lay tu npm.
+Ma nguon: https://github.com/ffmpegwasm/ffmpeg.wasm va https://ffmpeg.org

@@ -1,0 +1,1 @@
+{"name":"tu-edit","main":"worker/index.js","compatibility_date":"2026-12-01","workers_dev":true,"preview_urls":false,"ai":{"binding":"AI"},"kv_namespaces":[{"binding":"TRANG","id":"310248d439114dc786fcf6c67e948f90"}],"observability":{"enabled":true}}
